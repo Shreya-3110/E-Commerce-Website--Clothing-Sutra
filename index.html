@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUTRA | Modern Gen-Z Ethnic Wear</title>
+  <meta name="description" content="Aesthetic, minimal, and organic ethnic wear for Gen-Z. Explore modern kurtis, palazzos, dhotis, and co-ords. Designed for conscious comfort.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons (for clean UI icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Styling -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" id="announcementBar">
+    <span>CONSCIOUS CRAFTSMANSHIP • FREE SHIPPING ON ORDERS OVER ₹2,999</span>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="main-header" id="mainHeader">
+    <div class="nav-container">
+      <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars-staggered"></i>
+      </button>
+      
+      <nav class="nav-links" id="navLinks">
+        <a href="#shop" class="nav-item">Shop</a>
+        <a href="#mix-match" class="nav-item">Mix & Match</a>
+        <a href="#lookbook" class="nav-item">Lookbook</a>
+        <a href="#story" class="nav-item">Our Story</a>
+      </nav>
+
+      <div class="logo-container">
+        <a href="#" class="brand-logo">S U T R A  •  सूत्र</a>
+      </div>
+
+      <div class="header-actions">
+        <button class="action-btn" id="searchBtn" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="action-btn" id="sizeGuideBtn" aria-label="Size Assistant">
+          <i class="fa-solid fa-ruler-combined"></i>
+          <span class="btn-tooltip">Size Finder</span>
+        </button>
+        <button class="action-btn cart-trigger" id="cartBtn" aria-label="Open Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cartBadgeCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Dropdown Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-inner">
+      <button class="mobile-menu-close" id="mobileMenuClose"><i class="fa-solid fa-xmark"></i></button>
+      <a href="#shop" class="mobile-link">Shop</a>
+      <a href="#mix-match" class="mobile-link">Mix & Match</a>
+      <a href="#lookbook" class="mobile-link">Lookbook</a>
+      <a href="#story" class="mobile-link">Our Story</a>
+    </div>
+  </div>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-container">
+      <button class="search-close" id="searchCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      <input type="text" id="searchInput" placeholder="Search kurtis, dhotis, overlays..." autocomplete="off">
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-image-wrapper">
+        <img src="assets/hero_banner.png" alt="Sutra Minimalist Gen-Z Ethnic Wear" class="hero-img">
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <span class="hero-subtitle">SUMMER COLLECTION 2026</span>
+        <h1 class="hero-title">Raw Fabrics.<br>Refined Silhouettes.</h1>
+        <p class="hero-description">Earth-first ethnic staples hand-crafted for the Gen-Z wardrobe. Fluid designs that blend comfort with minimal luxury.</p>
+        <div class="hero-cta-group">
+          <a href="#shop" class="btn btn-primary">Shop Collection</a>
+          <a href="#mix-match" class="btn btn-secondary">Mix & Match Studio</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Philosophy Section -->
+    <section class="philosophy-section" id="story">
+      <div class="section-container">
+        <div class="philosophy-grid">
+          <div class="philosophy-text-block">
+            <h2 class="section-title">The Sutra Ethos</h2>
+            <p class="highlight-text">Sutra (सूत्र) is Sanskrit for thread. We bind traditional South Asian artisanal block printing and weaving with contemporary structural design.</p>
+            <p class="body-text">We make garments that breathe. No stiff synthetic linings. No overwhelming gold borders. Just linen, handspun khadi, organic silk, and handloom cotton tailored for fluid, daily street styling.</p>
+            <div class="ethos-features">
+              <div class="feature-item">
+                <span class="feature-num">01</span>
+                <div>
+                  <h4 class="feature-title">Pure Linen & Cotton</h4>
+                  <p class="feature-desc">100% biodegradable organic fabrics sourced from local weaving clusters.</p>
+                </div>
+              </div>
+              <div class="feature-item">
+                <span class="feature-num">02</span>
+                <div>
+                  <h4 class="feature-title">Aesthetic Minimalism</h4>
+                  <p class="feature-desc">Muted tones, clean lines, and functional details like hidden pockets.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="philosophy-visual">
+            <div class="mood-box">
+              <span class="mood-label">EST. 2026</span>
+              <p class="mood-quote">"Simplicity is the ultimate ornamentation."</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unique Feature: Mix & Match Visualizer -->
+    <section class="mix-match-section" id="mix-match">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-tag">interactive studio</span>
+          <h2 class="section-title">The Mix & Match Visualizer</h2>
+          <p class="section-subtitle">Ditch the guesswork. Pair tops and bottoms dynamically to customize your own contemporary silhouette.</p>
+        </div>
+
+        <div class="visualizer-container">
+          <!-- Left side: Combined Visualizer Canvas -->
+          <div class="visualizer-canvas-box">
+            <div class="visualizer-canvas">
+              <div class="canvas-panel top-panel" id="canvasTopPanel">
+                <img id="visualizerTopImg" src="assets/clay_kurti.png" alt="Selected Top">
+                <div class="canvas-label">Top Selection</div>
+              </div>
+              <div class="canvas-panel bottom-panel" id="canvasBottomPanel">
+                <img id="visualizerBottomImg" src="assets/charcoal_dhoti.png" alt="Selected Bottom">
+                <div class="canvas-label">Bottom Selection</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right side: Selection Panels -->
+          <div class="visualizer-selector-box">
+            <!-- Tops Selector -->
+            <div class="selector-group">
+              <h3 class="selector-title">1. Select a Top</h3>
+              <div class="options-grid" id="topOptionsGrid">
+                <!-- Dynamically populated via JS -->
+              </div>
+            </div>
+
+            <!-- Bottoms Selector -->
+            <div class="selector-group">
+              <div class="selector-header-flex">
+                <h3 class="selector-title">2. Select a Bottom</h3>
+                <div class="visualizer-toggle-buttons">
+                  <button class="toggle-mode-btn active" id="modeEthnicBtn">Sutra Bottoms</button>
+                  <button class="toggle-mode-btn" id="modeStreetBtn">My Closet</button>
+                </div>
+              </div>
+              <div class="options-grid" id="bottomOptionsGrid">
+                <!-- Dynamically populated via JS -->
+              </div>
+              <!-- Denim Matchmaker Wizard Trigger -->
+              <div class="closet-wizard-trigger-box" id="closetWizardTriggerBox" style="display: none; margin-top: 15px;">
+                <button class="btn btn-secondary btn-block" id="openMatchmakerBtn" style="font-size: 0.8rem; padding: 10px; border: 1px dashed var(--accent-terracotta);">
+                  <i class="fa-solid fa-wand-magic-sparkles" style="margin-right: 8px; color: var(--accent-terracotta);"></i> Matchmaker Closet Wizard
+                </button>
+              </div>
+            </div>
+
+            <!-- Matchmaker Tips (visible when custom denim configured) -->
+            <div class="matchmaker-tips-box" id="matchmakerTipsBox" style="display: none; margin-top: 15px; margin-bottom: 15px;">
+              <div class="tips-header" style="display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 0.85rem; color: var(--accent-terracotta); margin-bottom: 6px;">
+                <i class="fa-solid fa-lightbulb"></i>
+                <span>STYLIST TIP</span>
+              </div>
+              <p class="tips-body" id="matchmakerTipText" style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.4; background-color: var(--bg-secondary); padding: 12px; border-left: 2.5px solid var(--accent-terracotta);">
+                Select your jeans fit and color in the wizard to see customized recommendations.
+              </p>
+            </div>
+
+            <!-- Combo Summary & CTA -->
+            <div class="combo-summary-box">
+              <div class="combo-details">
+                <div class="combo-item-row">
+                  <span class="combo-item-name" id="comboTopName">Clay Asymmetric Kurti</span>
+                  <span class="combo-item-price" id="comboTopPrice">₹1,899</span>
+                </div>
+                <div class="combo-item-row">
+                  <span class="combo-item-name" id="comboBottomName">Charcoal Dhoti Pants</span>
+                  <span class="combo-item-price" id="comboBottomPrice">₹1,699</span>
+                </div>
+                <div class="combo-total-row">
+                  <span>Bundled Look Price:</span>
+                  <span class="combo-total-price" id="comboTotalPrice">₹3,598</span>
+                </div>
+              </div>
+
+              <!-- Sizes selector for bundle -->
+              <div class="bundle-sizes">
+                <div class="size-select-col">
+                  <label for="bundleTopSize">Top Size</label>
+                  <select id="bundleTopSize" class="select-input">
+                    <option value="34">34 (S)</option>
+                    <option value="36" selected>36 (M)</option>
+                    <option value="38">38 (L)</option>
+                    <option value="40">40 (XL)</option>
+                    <option value="42">42 (XXL)</option>
+                  </select>
+                </div>
+                <div class="size-select-col">
+                  <label for="bundleBottomSize">Bottom Size</label>
+                  <select id="bundleBottomSize" class="select-input">
+                    <option value="34">34 (S)</option>
+                    <option value="36" selected>36 (M)</option>
+                    <option value="38">38 (L)</option>
+                    <option value="40">40 (XL)</option>
+                    <option value="42">42 (XXL)</option>
+                  </select>
+                </div>
+              </div>
+
+              <button class="btn btn-primary btn-block" id="addBundleToCartBtn">
+                <i class="fa-solid fa-cart-arrow-down icon-margin"></i> Add Combined Look to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Catalog Grid -->
+    <section class="catalog-section" id="shop">
+      <div class="section-container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag">the collection</span>
+            <h2 class="section-title">The Daily Wear Staples</h2>
+          </div>
+          <div class="catalog-filters">
+            <button class="filter-btn active" data-filter="all">All Items</button>
+            <button class="filter-btn" data-filter="top">Tops</button>
+            <button class="filter-btn" data-filter="bottom">Bottoms</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Dynamically populated via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Lookbook Section -->
+    <section class="lookbook-section" id="lookbook">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-tag">street style lookbook</span>
+          <h2 class="section-title">Modern Ethnic in the Wild</h2>
+          <p class="section-subtitle">How our community styles Sutra. Tag us on socials @SutraStudio to get featured.</p>
+        </div>
+
+        <!-- Horizontal scroll lookbook -->
+        <div class="lookbook-wrapper">
+          <div class="lookbook-track">
+            
+            <div class="lookbook-card">
+              <div class="lookbook-img-box">
+                <img src="assets/hero_banner.png" alt="Minimal Linen Look">
+              </div>
+              <div class="lookbook-info">
+                <span class="look-tags">#ClayLook • Linen Co-ord</span>
+                <p class="look-quote">"The drape on this is incredibly soft. Perfect for long humid days."</p>
+                <button class="lookbook-shop-btn" data-top="clay-kurti" data-bottom="terracotta-palazzo">Shop This Look</button>
+              </div>
+            </div>
+
+            <div class="lookbook-card">
+              <div class="lookbook-img-box">
+                <img src="assets/sage_overlay.png" alt="Sage Street Vibe">
+              </div>
+              <div class="lookbook-info">
+                <span class="look-tags">#SageVibes • Overlay Shrug</span>
+                <p class="look-quote">"Pairs with jeans or dhoti pants alike. Ultimate utility wear."</p>
+                <button class="lookbook-shop-btn" data-top="sage-overlay" data-bottom="charcoal-dhoti">Shop This Look</button>
+              </div>
+            </div>
+
+            <div class="lookbook-card">
+              <div class="lookbook-img-box">
+                <img src="assets/ivory_top.png" alt="Classic White and Clay">
+              </div>
+              <div class="lookbook-info">
+                <span class="look-tags">#ClassicIvory • Minimalist Top</span>
+                <p class="look-quote">"Super breathable cotton silk, subtle thread details look so high end."</p>
+                <button class="lookbook-shop-btn" data-top="ivory-top" data-bottom="sand-skirt">Shop This Look</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fabric Care & Longevity Assistant Section -->
+    <section class="care-section" id="care-lab">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <span class="section-tag">art of preservation</span>
+          <h2 class="section-title">Artisanal Care Lab</h2>
+          <p class="section-subtitle">Natural fabrics like khadi and linen live longer with gentle care. Select a fabric challenge below to see care steps.</p>
+        </div>
+
+        <div class="care-lab-container">
+          <!-- Left side: Challenge buttons -->
+          <div class="care-challenges-grid">
+            <button class="care-tab-btn active" data-challenge="wash">
+              <i class="fa-solid fa-soap"></i>
+              <div>
+                <span class="tab-btn-title">First Wash Routine</span>
+                <span class="tab-btn-desc">How to set natural indigo/terracotta dyes</span>
+              </div>
+            </button>
+            <button class="care-tab-btn" data-challenge="stain">
+              <i class="fa-solid fa-droplet-slash"></i>
+              <div>
+                <span class="tab-btn-title">Removing Tea/Oil Stains</span>
+                <span class="tab-btn-desc">Treating natural fibers gently</span>
+              </div>
+            </button>
+            <button class="care-tab-btn" data-challenge="wrinkles">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <div>
+                <span class="tab-btn-title">Wrinkles on Khadi & Linen</span>
+                <span class="tab-btn-desc">Achieving the perfect organic drape</span>
+              </div>
+            </button>
+            <button class="care-tab-btn" data-challenge="silk">
+              <i class="fa-solid fa-box-archive"></i>
+              <div>
+                <span class="tab-btn-title">Storing Silk & Organza</span>
+                <span class="tab-btn-desc">Preventing thread fraying & silverfish</span>
+              </div>
+            </button>
+          </div>
+
+          <!-- Right side: Care steps card display -->
+          <div class="care-steps-display" id="careStepsDisplay">
+            <!-- Dynamically populated via JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Values Grid -->
+    <section class="values-section">
+      <div class="section-container">
+        <div class="values-grid">
+          <div class="value-card">
+            <div class="value-icon"><i class="fa-solid fa-leaf"></i></div>
+            <h3 class="value-title">100% Earth Conscious</h3>
+            <p class="value-text">Zero synthetic blends. We work exclusively with certified organic Indian cotton and linen, colored with safe, low-impact dyes.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon"><i class="fa-solid fa-people-carry-box"></i></div>
+            <h3 class="value-title">Fair Wages & Craft Preservation</h3>
+            <p class="value-text">We source directly from artisanal cooperative clusters in Rajasthan, Madhya Pradesh, and Gujarat, paying above-average fair wages.</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon"><i class="fa-solid fa-box-open"></i></div>
+            <h3 class="value-title">Zero Plastic Packaging</h3>
+            <p class="value-text">Your order arrives in hand-stamped recycled canvas bags wrapped in post-consumer seed paper that you can plant in your garden.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand-col">
+        <span class="footer-logo">S U T R A</span>
+        <p class="footer-tagline">Reimagining South Asian ethnic silhouettes for the modern conscious wardrobe.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 class="footer-heading">Collections</h4>
+        <ul class="footer-links">
+          <li><a href="#shop">Tops & Kurtis</a></li>
+          <li><a href="#shop">Palazzos & Bottoms</a></li>
+          <li><a href="#mix-match">Mix & Match Sets</a></li>
+          <li><a href="#lookbook">Community Lookbook</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 class="footer-heading">Help</h4>
+        <ul class="footer-links">
+          <li><a href="#" id="footerSizeBtn">Sizing Guide</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">Artisanal Care Guide</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter-col">
+        <h4 class="footer-heading">Join the Sutra Circle</h4>
+        <p class="newsletter-desc">Sign up for early launch notifications, fabric breakdowns, and secret lookbooks.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="you@example.com" required aria-label="Email Address">
+          <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+        <p class="newsletter-success" id="newsletterSuccess">Welcome to the circle. 🌿</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 SUTRA Studio. All rights reserved. Made with love for the conscious generation.</p>
+    </div>
+  </footer>
+
+  <!-- Denim Matchmaker Modal -->
+  <div class="modal" id="denimMatchmakerModal">
+    <div class="modal-backdrop" id="matchmakerBackdrop"></div>
+    <div class="modal-content matchmaker-modal-card" style="max-width: 500px; padding: 40px; background-color: var(--bg-primary); border: 1.5px solid var(--text-primary); box-shadow: 0 20px 50px rgba(0,0,0,0.15); position: relative; width: 90%; z-index: 3000;">
+      <button class="modal-close" id="matchmakerModalClose"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div class="modal-header" style="margin-bottom: 30px;">
+        <h3 class="modal-title" style="font-size: 1.8rem; font-family: var(--font-display); margin-bottom: 6px;">Denim Matchmaker</h3>
+        <p class="modal-subtitle" style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.4;">Tell us about the jeans in your closet, and we'll help style the perfect ethnic look.</p>
+      </div>
+
+      <!-- Step 1: Fit Selection -->
+      <div class="matchmaker-step active" id="matchmakerStep1">
+        <h4 class="quiz-question" style="font-family: var(--font-body); font-weight: 700; font-size: 0.95rem; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 0.05em;">1. What fit / shape are your jeans?</h4>
+        <div class="matchmaker-options-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
+          <button class="matchmaker-option-btn fit-select-btn" data-fit="bell-bottoms" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 20px; background-color: var(--card-bg); border: 1px solid var(--border-color); cursor: pointer; transition: var(--transition-smooth); font-family: var(--font-body); font-weight: 600; font-size: 0.85rem;">
+            <i class="fa-solid fa-person-dress-burst" style="font-size: 1.8rem; color: var(--text-secondary);"></i>
+            <span>Bell Bottoms</span>
+          </button>
+          <button class="matchmaker-option-btn fit-select-btn" data-fit="wide-leg" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 20px; background-color: var(--card-bg); border: 1px solid var(--border-color); cursor: pointer; transition: var(--transition-smooth); font-family: var(--font-body); font-weight: 600; font-size: 0.85rem;">
+            <i class="fa-solid fa-arrows-left-right" style="font-size: 1.8rem; color: var(--text-secondary);"></i>
+            <span>Wide Leg</span>
+          </button>
+          <button class="matchmaker-option-btn fit-select-btn" data-fit="straight-fit" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 20px; background-color: var(--card-bg); border: 1px solid var(--border-color); cursor: pointer; transition: var(--transition-smooth); font-family: var(--font-body); font-weight: 600; font-size: 0.85rem;">
+            <i class="fa-solid fa-grip-lines-vertical" style="font-size: 1.8rem; color: var(--text-secondary);"></i>
+            <span>Straight Fit</span>
+          </button>
+          <button class="matchmaker-option-btn fit-select-btn" data-fit="skinny" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 20px; background-color: var(--card-bg); border: 1px solid var(--border-color); cursor: pointer; transition: var(--transition-smooth); font-family: var(--font-body); font-weight: 600; font-size: 0.85rem;">
+            <i class="fa-solid fa-ruler-vertical" style="font-size: 1.8rem; color: var(--text-secondary);"></i>
+            <span>Skinny Jeans</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Step 2: Wash Selection -->
+      <div class="matchmaker-step" id="matchmakerStep2" style="display: none;">
+        <h4 class="quiz-question" style="font-family: var(--font-body); font-weight: 700; font-size: 0.95rem; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 0.05em;">2. What color / wash are they?</h4>
+        <div class="matchmaker-color-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; margin-bottom: 25px;">
+          <button class="matchmaker-color-btn color-select-btn" data-color="light-blue" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 15px; background-color: var(--card-bg); border: 1px solid var(--border-color); cursor: pointer; transition: var(--transition-smooth); font-family: var(--font-body); font-weight: 600; font-size: 0.85rem;">
+            <span class="color-swatch" style="width: 25px; height: 25px; border-radius: 50%; background-color: #A9C6E2; border: 1px solid rgba(0,0,0,0.1); display: inline-block;"></span>
+            <span>Light Blue</span>
+          </button>
+          <button class="matchmaker-color-btn color-select-btn" data-color="dark-indigo" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 15px; background-color: var(--card-bg); border: 1px solid var(--border-color); cursor: pointer; transition: var(--transition-smooth); font-family: var(--font-body); font-weight: 600; font-size: 0.85rem;">
+            <span class="color-swatch" style="width: 25px; height: 25px; border-radius: 50%; background-color: #2D4C75; border: 1px solid rgba(0,0,0,0.1); display: inline-block;"></span>
+            <span>Dark Indigo</span>
+          </button>
+          <button class="matchmaker-color-btn color-select-btn" data-color="black" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 15px; background-color: var(--card-bg); border: 1px solid var(--border-color); cursor: pointer; transition: var(--transition-smooth); font-family: var(--font-body); font-weight: 600; font-size: 0.85rem;">
+            <span class="color-swatch" style="width: 25px; height: 25px; border-radius: 50%; background-color: #2B2B2B; border: 1px solid rgba(0,0,0,0.1); display: inline-block;"></span>
+            <span>Charcoal Black</span>
+          </button>
+          <button class="matchmaker-color-btn color-select-btn" data-color="white" style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 15px; background-color: var(--card-bg); border: 1px solid var(--border-color); cursor: pointer; transition: var(--transition-smooth); font-family: var(--font-body); font-weight: 600; font-size: 0.85rem;">
+            <span class="color-swatch" style="width: 25px; height: 25px; border-radius: 50%; background-color: #FAF9F6; border: 1px solid rgba(0,0,0,0.1); display: inline-block;"></span>
+            <span>Summer White</span>
+          </button>
+        </div>
+        <div class="wizard-nav-buttons" style="display: flex; gap: 15px;">
+          <button class="btn btn-secondary btn-block" id="matchmakerPrevBtn" style="padding: 10px;">Back</button>
+        </div>
+      </div>
+
+      <!-- Step 3: Styling Analysis Complete -->
+      <div class="matchmaker-step" id="matchmakerResultStep" style="display: none;">
+        <div class="result-celebration" style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 15px;">
+          <i class="fa-solid fa-wand-magic-sparkles celebration-icon" style="font-size: 3rem; color: var(--accent-terracotta);"></i>
+          <h4 class="result-title" style="font-family: var(--font-display); font-size: 1.5rem; margin-bottom: 5px;">Analysis Complete!</h4>
+          <p class="recommended-desc" id="matchmakerResultDesc" style="font-size: 0.88rem; color: var(--text-secondary); line-height: 1.5; margin-bottom: 15px;">We have mapped your denim profile. Ready to see the top styles curated for you?</p>
+          <button class="btn btn-primary btn-block" id="applyMatchmakerBtn" style="padding: 12px 25px;">Generate Matching Tops</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sizing Assistant Modal -->
+  <div class="modal" id="sizeGuideModal">
+    <div class="modal-backdrop" id="sizeGuideBackdrop"></div>
+    <div class="modal-content size-modal-card">
+      <button class="modal-close" id="sizeModalClose"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div class="modal-header">
+        <h3 class="modal-title">Find Your Sutra Fit</h3>
+        <p class="modal-subtitle">Our items are designed for relaxed, flowing drapes. We will help you find the size that fits your style.</p>
+      </div>
+
+      <div class="size-quiz-step active" id="quizStep1">
+        <h4 class="quiz-question">1. What is your height range?</h4>
+        <div class="quiz-options-vertical">
+          <button class="quiz-option-btn" data-value="petite">Petite (Under 5'3" / 160cm)</button>
+          <button class="quiz-option-btn" data-value="average">Average (5'3" - 5'7" / 160-170cm)</button>
+          <button class="quiz-option-btn" data-value="tall">Tall (Over 5'7" / 170cm)</button>
+        </div>
+      </div>
+
+      <div class="size-quiz-step" id="quizStep2">
+        <h4 class="quiz-question">2. How do you prefer your garments to drape?</h4>
+        <div class="quiz-options-vertical">
+          <button class="quiz-option-btn" data-value="tailored">Tailored & Structured (Closer to body)</button>
+          <button class="quiz-option-btn" data-value="relaxed">Relaxed & Standard (Comfortable flow)</button>
+          <button class="quiz-option-btn" data-value="oversized">Artisanal Oversized (Extra drape, street style)</button>
+        </div>
+      </div>
+
+      <div class="size-quiz-step" id="quizStep3">
+        <h4 class="quiz-question">3. What is your standard retail shirt size?</h4>
+        <div class="quiz-options-grid">
+          <button class="quiz-option-btn" data-value="32">32 (XS)</button>
+          <button class="quiz-option-btn" data-value="34">34 (S)</button>
+          <button class="quiz-option-btn" data-value="36">36 (M)</button>
+          <button class="quiz-option-btn" data-value="38">38 (L)</button>
+          <button class="quiz-option-btn" data-value="40">40 (XL)</button>
+          <button class="quiz-option-btn" data-value="42">42 (XXL)</button>
+        </div>
+      </div>
+
+      <div class="size-quiz-step" id="quizResultStep">
+        <div class="result-celebration">
+          <i class="fa-solid fa-circle-check celebration-icon"></i>
+          <h4 class="result-title">Your Recommended Size:</h4>
+          <div class="recommended-size-badge" id="recommendedSizeBadge">36</div>
+          <p class="recommended-desc" id="recommendedSizeDesc">Based on your preferences, we recommend size 36 for a relaxed, breathing drape.</p>
+          <button class="btn btn-primary" id="applySizeBtn">Apply & Save Size</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shopping Cart Side Drawer -->
+  <div class="cart-drawer-wrapper" id="cartDrawerWrapper">
+    <div class="cart-drawer-backdrop" id="cartDrawerBackdrop"></div>
+    <div class="cart-drawer" id="cartDrawer">
+      <div class="cart-drawer-header">
+        <h3 class="cart-title">Your Bag (<span id="cartCountHeader">0</span>)</h3>
+        <button class="cart-close-btn" id="cartCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <!-- Empty State -->
+      <div class="cart-empty-state" id="cartEmptyState">
+        <i class="fa-solid fa-bag-shopping empty-icon"></i>
+        <p class="empty-text">Your shopping bag is empty.</p>
+        <a href="#shop" class="btn btn-primary" id="shopNowCartBtn">Browse Collection</a>
+      </div>
+
+      <!-- Items Container -->
+      <div class="cart-items-container" id="cartItemsContainer">
+        <!-- Dynamically populated via JS -->
+      </div>
+
+      <!-- Footer calculations -->
+      <div class="cart-drawer-footer" id="cartDrawerFooter">
+        <div class="cart-calc-row">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">₹0.00</span>
+        </div>
+        <div class="cart-calc-row free-shipping-meter">
+          <div class="shipping-meter-header">
+            <span id="shippingMeterText">Spend ₹2,999 more for Free Shipping</span>
+          </div>
+          <div class="shipping-progress-bar">
+            <div class="shipping-progress-fill" id="shippingProgressFill"></div>
+          </div>
+        </div>
+        <div class="cart-calc-row">
+          <span>Shipping</span>
+          <span id="cartShipping">Calculated next</span>
+        </div>
+        <button class="btn btn-primary btn-block checkout-btn" id="checkoutBtn">
+          Checkout Now <i class="fa-solid fa-arrow-right icon-margin-left"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Success Modal -->
+  <div class="modal" id="checkoutModal">
+    <div class="modal-backdrop"></div>
+    <div class="modal-content checkout-success-card">
+      <div class="checkout-success-body">
+        <div class="success-icon-ring">
+          <i class="fa-solid fa-heart success-check-icon"></i>
+        </div>
+        <h3 class="success-heading">Order Placed!</h3>
+        <p class="success-subtext">Thank you for supporting conscious slow fashion. Your order has been registered.</p>
+        
+        <div class="order-details-box">
+          <p><strong>Order Reference:</strong> <span id="checkoutOrderRef">#SUT-58291-2026</span></p>
+          <p><strong>Total Charged:</strong> <span id="checkoutTotalVal">₹0.00</span></p>
+          <p class="environmental-impact-tip">
+            <i class="fa-solid fa-seedling"></i> By purchasing this organic linen combination, you saved <strong>420 gallons of water</strong> compared to synthetic alternatives.
+          </p>
+        </div>
+
+        <button class="btn btn-primary btn-block" id="successCloseBtn">Continue Exploring</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Core Scripts -->
+  <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "sutra-ethnic",
+  "version": "1.0.0",
+  "description": "Sutra - Gen-Z Minimalist Ethnic Wear E-Commerce",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python server.py"
+  },
+  "dependencies": {}
+}
